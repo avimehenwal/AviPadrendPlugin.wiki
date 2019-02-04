@@ -6,7 +6,10 @@ PADrend.getSceneManager().registerNode("root", rootNode);
 shorthand to generate cube
 ```
 var cube1 = new MinSG.GeometryNode(Rendering.MeshBuilder.createBox(new Geometry.Box(0,0,0,1,1,1)));
-
+// set colour
+var meshBuilder = new Rendering.MeshBuilder();
+meshBuilder.color(color);
+color = new Util.Color4f(1, 0, 0, 1)
 ```
 Displace the second cube mesh object
 ```
@@ -88,7 +91,7 @@ var shaderState = new MinSG.ShaderState(shader);
  	materialState.setSpecular(specular);
  	materialState.setShininess(shininess);
  	
- 	//creating a new light node having a white light color
+ 	//creating a new light node having a white light 
 	var pointLightNode = new MinSG.LightNode(MinSG.LightNode.POINT);
 	pointLightNode.setAmbientLightColor(new Util.Color4f(1.0, 1.0, 1.0, 1.0));
 	pointLightNode.setSpecularLightColor(new Util.Color4f(1.0, 1.0, 1.0, 1.0));
